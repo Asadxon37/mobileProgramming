@@ -18,6 +18,7 @@ class ApiCatalogApp extends StatelessWidget {
       child: BlocProvider<ProductsCubit>(
         create: (context) => ProductsCubit(context.read<ProductApi>())..load(),
         child: MaterialApp(
+          debugShowCheckedModeBanner: false,
           title: 'API Catalog',
           theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),

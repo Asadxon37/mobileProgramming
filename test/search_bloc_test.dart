@@ -44,7 +44,7 @@ void main() {
       });
       return SearchBloc(ProductApi(client));
     },
-    act: (bloc) => bloc.add(const SearchSubmitted('')),
+    act: (bloc) => bloc.add(const SearchSubmitted(' ')),
     expect: () => [
       isA<SearchIdle>(),
     ],
