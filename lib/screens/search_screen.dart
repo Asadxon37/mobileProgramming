@@ -60,7 +60,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     child: CircularProgressIndicator(),
                   ),
                 SearchEmpty(:final query) => Center(
-                    child: Text('No products found for "\$query".'),
+                    child: Text('No products found for "$query".'),
                   ),
                 SearchError(:final message) => Center(
                     child: Padding(

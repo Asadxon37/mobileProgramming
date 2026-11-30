@@ -62,7 +62,7 @@ class ProductsScreen extends StatelessWidget {
                             ? const CircularProgressIndicator()
                             : OutlinedButton(
                                 onPressed: () => context.read<ProductsCubit>().loadMore(),
-                                child: Text('Load more (\${products.length} of \$total)'),
+                                child: Text('Load more (${products.length} of $total)'),
                               ),
                       ),
                     );

@@ -115,15 +115,15 @@ class _ProductDetailsView extends StatelessWidget {
           child: Padding(
             padding: const EdgeInsets.all(12),
             child: Text(
-              'Width: \${product.dimensions.width} cm  •  '
-              'Height: \${product.dimensions.height} cm  •  '
-              'Depth: \${product.dimensions.depth} cm',
+              'Width: ${product.dimensions.width} cm  •  '
+              'Height: ${product.dimensions.height} cm  •  '
+              'Depth: ${product.dimensions.depth} cm',
             ),
           ),
         ),
         const SizedBox(height: 16),
         Text(
-          'Reviews (\${product.reviews.length})',
+          'Reviews (${product.reviews.length})',
           style: Theme.of(context).textTheme.titleMedium,
         ),
         const SizedBox(height: 8),
