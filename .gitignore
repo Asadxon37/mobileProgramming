@@ -1,0 +1,25 @@
+# Dart and Flutter
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE
+.idea/
+*.iml
+
+# Android
+**/local.properties
+
+# iOS generated files
+**/Generated.xcconfig
+**/ephemeral/
+
+# macOS
+.DS_Store
+
+
+**/flutter_export_environment.sh
