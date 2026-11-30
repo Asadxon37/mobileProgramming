@@ -27,7 +27,7 @@ void main() {
     final page = await api.getProducts();
 
     expect(page.products.length, 1);
-    expect(page.products.first.title, 'Essence Mascara Lash Princess');
+    expect(page.products.first.id, 1);
   });
 
   test('getProduct throws ApiException on 404 response', () async {
