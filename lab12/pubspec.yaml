@@ -1,0 +1,27 @@
+name: people_book
+description: People Book - random users, shared_preferences and SQLite (Lab 12).
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  flutter_bloc: ^9.1.0
+  shared_preferences: ^2.3.2
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  material_ui: ^1.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^10.0.0
+  sqflite_common_ffi: ^2.3.4
+
+flutter:
+  uses-material-design: true
