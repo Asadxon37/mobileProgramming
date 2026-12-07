@@ -15,23 +15,14 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  try {
-    if (!kIsWeb && (Platform.isWindows || Platform.isLinux)) {
-      sqfliteFfiInit();
-      databaseFactory = databaseFactoryFfi;
-    }
-    final prefs = await SharedPreferences.getInstance();
-    final db = await FavouritesDb.open();
-    runApp(PeopleBookApp(settings: SettingsStore(prefs), favourites: db));
-  } catch (e, st) {
-    runApp(MaterialApp(
-      home: Scaffold(
-        body: SafeArea(child: SingleChildScrollView(child: Text('STARTUP ERROR:\n$e\n\n$st'))),
-      ),
-    ));
+  if (!kIsWeb && (Platform.isWindows || Platform.isLinux)) {
+    sqfliteFfiInit();
+    databaseFactory = databaseFactoryFfi;
   }
+  final prefs = await SharedPreferences.getInstance();
+  final db = await FavouritesDb.open();
+  runApp(PeopleBookApp(settings: SettingsStore(prefs), favourites: db));
 }
-
 class PeopleBookApp extends StatelessWidget {
   const PeopleBookApp({super.key, required this.settings, required this.favourites});
   final SettingsStore settings;
